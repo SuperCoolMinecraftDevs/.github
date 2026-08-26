@@ -6,8 +6,8 @@ body:
     attributes:
       value: |
         For anything structural (new dependency, architecture change, new
-        subsystem), it helps to describe the problem before the solution —
-        we may land on a different approach than the one you had in mind.
+        subsystem), it helps to describe the problem before the solution.
+        We may land on a different approach than the one you had in mind.
 
   - type: textarea
     id: problem
@@ -37,6 +37,6 @@ body:
     id: context
     attributes:
       label: Additional context
-      description: Anything else — links, screenshots, related issues.
+      description: Anything else, like links, screenshots, or related issues.
     validations:
       required: false

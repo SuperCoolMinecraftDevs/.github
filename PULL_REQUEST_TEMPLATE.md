@@ -13,8 +13,7 @@
 
 ## Checklist
 
-- [ ] I opened an issue first for anything structural (new dependency,
-      architecture change, new subsystem) — or this is a small/obvious fix
+- [ ] I opened an issue first for anything structural (new dependency, architecture change, new subsystem), or this is a small, obvious fix
 - [ ] Commits are small and focused, with clear messages
 - [ ] Docs are updated if behavior changed
 - [ ] CI passes

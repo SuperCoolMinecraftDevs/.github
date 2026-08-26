@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Thanks for taking the time to report a bug. Please check open and
-        closed issues first — someone may have already hit this.
+        closed issues first, since someone may have already hit this.
 
   - type: textarea
     id: description
